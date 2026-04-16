@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <title>Ma boutique</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T6LCVLKMHC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T6LCVLKMHC');
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+html {
+  scroll-behavior: smooth;
+}
+</style>
+</head>
+<body>
+  
+    <header class="header-hero" id="accueil">
+        <h1>Bienvenue sur <span style="color:#ff9800;">Ma Boutique</span></h1>
+        <p>Produits du terroir marocain, qualité et authenticité</p>
+    </header>
+    <nav>
+        <ul class="menu">
+            <li><a href="#accueil">Accueil</a></li>
+            <li class="dropdown">
+                <a href="#">Produits &#9662;</a>
+                <ul class="submenu">
+                    <li><a href="#amlou">Amlou</a></li>
+                    <li><a href="#miel">Miel</a></li>
+                    <li><a href="#huile-argan">Huile d'argan</a></li>
+                </ul>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#apropos">À propos</a></li>
+        </ul>
+    </nav>
+   <main>
+     <h1 id="accueil">Bienvenue sur ma boutique</h1>
+    
+    <div class="produits-container">
+        <div class="produit" id="amlou">
+            <img src="amlou-accompagne-d-amandes-d-huile-vegetale-et-de-miel.jpeg" alt="Amlou">
+            <h3>Amlou</h3>
+            <p>Pâte à tartiner berbère à base d’amandes, de miel et d’huile d’argan.</p>
+            <span class="prix">19,99 €</span>
+            <button class="ajouter">Ajouter au panier</button>
+            <button class="whatsapp-btn" type="button">Acheter via WhatsApp</button>
+        </div>
+        <div class="produit" id="miel">
+            <img src="miel.jpeg" alt="Miel">
+            <h3>Miel</h3>
+            <p>Miel pur du Maroc, parfait pour tartines et recettes.</p>
+             <span class="prix">14,99 €</span>
+            <button class="ajouter">Ajouter au panier</button>
+            <button class="whatsapp-btn" type="button">Acheter via WhatsApp</button>
+        </div>
+        <div class="produit" id="huile-argan">
+            <img src="Fotolia_50062965_M.jpg" alt="Huile d'argan">
+            <h3>Huile d'argan</h3>
+            <p>Huile d'argan pure, idéale en cuisine et cosmétique.</p>
+            <span class="prix">29,99 €</span>
+            <button class="ajouter">Ajouter au panier</button>
+            <button class="whatsapp-btn" type="button">Acheter via WhatsApp</button>
+        </div>
+    </div>
+
+<section id="newsletter" class="newsletter-section">
+    <h2>Inscrivez-vous à notre newsletter</h2>
+    <form>
+        <input type="email" placeholder="Votre email" required>
+        <button type="submit">S'inscrire</button>
+    </form>
+</section>
+<section id="temoignages" class="temoignages-section">
+    <h2>Témoignages de nos clients</h2>
+    <div class="temoignages-container">
+        <blockquote>
+            <p>“Des produits de grande qualité, livraison rapide. Je recommande !”</p>
+            <span class="stars">★★★★★</span>
+            <cite>- Sarah B.</cite>
+        </blockquote>
+        <blockquote>
+            <p>“Le miel est délicieux et l’huile d’argan a transformé ma peau.”</p>
+            <span class="stars">★★★★★</span>
+            <cite>- Ahmed K.</cite>
+        </blockquote>
+    </div>
+</section>
+<section id="carte" class="carte-section">
+    <h2>Où nous trouver ?</h2>
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3347.234567890123!2d-9.5554814!3d30.4172185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdb3b6c1e1e1e1e1%3A0x1234567890abcdef!2sAgadir%2C%20Maroc!5e0!3m2!1sfr!2sma!4v1690000000000!5m2!1sfr!2sma" 
+        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</section>
+<section id="contact" class="contact-section">
+    <h2>Contactez-nous</h2>
+    <p>Une question ? Écrivez-nous à <a href="mailto:zakaria.amsaou@gmail.com">zakaria.amsaou@gmail.com</a></p>
+    <p>Ou appelez-nous au <strong>+212 6 42 61 13 69</strong></p>
+</section>
+</main>
+    
+    <footer>
+        &copy; 2026 Zakaria AMSAOU. Tous droits réservés.
+        
+    </footer>
+   
+
+</body>
+</html>
